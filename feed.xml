@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tech Immigrants</title>
+    <link>https://youtube.com/c/TechImmigrants</link>
+    <language>fa</language>
+    <description><![CDATA[تک ایمیگرنتس یک انجمن رایگانه که در اون همه سعی می‌کنیم داوطلبانه به همدیگه کمک کنیم و اطلاعات کاربردی در مورد مهاجرت کاری رو در اختیار هم بذاریم. ما در اینجا نه تشویق به مهاجرت می‌کنیم و نه منع، اینجا هستیم تا تجربیات رو به اشتراک بزاریم.
+
+Tech Immigrants is a free community where we voluntarily help each other with practical information about work immigration. We're here to share experiences, not to encourage or discourage immigration.]]></description>
+    <itunes:author>Sahar Pakseresht</itunes:author>
+    <itunes:owner>
+      <itunes:name>Sahar Pakseresht</itunes:name>
+      <itunes:email>sahar@techimmigrants.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    <itunes:category text="Technology"/>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:explicit>false</itunes:explicit>
+    <atom:link href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[تجربه مهاجرت با ویزای تحصیلی به فنلاند | Finland Student Visa No.1]]></title>
+      <description><![CDATA[اسحاق کارگر، دانشجوی دکترای رباتیک و هوش مصنوعی دانشگاه آلتو در فنلاند، در مورد گرفتن کار ریموت، اخذ پذیرش دکترا و فاند، و تجربه مصاحبه در شرکت‌های سامسونگ، دیپ مایند و لینکدین صحبت می‌کنه.
+
+YouTube: https://youtube.com/watch?v=cMp7QtJJqiY
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep01-finland-student-visa.mp3" length="58687533" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep01-finland-student-visa</guid>
+      <pubDate>Wed, 04 Nov 2020 12:00:00 GMT</pubDate>
+      <itunes:duration>1:01:08</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[تجربه مهاجرت با ویزای کاری به فنلاند | Finland Work Permit No.2]]></title>
+      <description><![CDATA[میلاد کرباسی زاده، دولوپر در فنلاند، از تجربیاتش در مورد رزومه درست کردن، اپلای کردن و آماده شدن برای مصاحبه صحبت می‌کنه.
+
+YouTube: https://youtube.com/watch?v=Y3yQ5nR6H1o
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep02-finland-work-permit.mp3" length="61862445" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep02-finland-work-permit</guid>
+      <pubDate>Wed, 04 Nov 2020 12:00:00 GMT</pubDate>
+      <itunes:duration>1:04:26</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[وبینار سوم: تجربه مهاجرت به کانادا از طریق ویزای تحصیلی]]></title>
+      <description><![CDATA[ارغوان مرادی، دانشجوی دکترای هوش مصنوعی دانشگاه پلی تکنیک مونترال، در مورد گرفتن پذیرش، ایمیل زدن به اساتید، مصاحبه، فاند و ویزای تحصیلی صحبت می‌کنه.
+
+YouTube: https://youtube.com/watch?v=119cLBcq5Sw
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep03-canada-student-visa.mp3" length="61695405" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep03-canada-student-visa</guid>
+      <pubDate>Mon, 09 Nov 2020 12:00:00 GMT</pubDate>
+      <itunes:duration>1:04:16</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[وبینار چهارم: تجربه مهاجرت به ایتالیا از طریق ویزای تحصیلی | Italy Student Visa]]></title>
+      <description><![CDATA[بهشید برادران، مدیر پروژه شرکت مدیاسِت در ایتالیا، در مورد دریافت ویزای تحصیلی، کار و اقامت و بورسیه‌های ایتالیا صحبت می‌کنه.
+
+YouTube: https://youtube.com/watch?v=miZR20ObC_I
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep04-italy-student-visa.mp3" length="55713453" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep04-italy-student-visa</guid>
+      <pubDate>Tue, 17 Nov 2020 12:00:00 GMT</pubDate>
+      <itunes:duration>58:02</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[وبینار ۵: تجربه مهاجرت به استرالیا از طریق نیروی متخصص | Australia Skilled Worker]]></title>
+      <description><![CDATA[سهیل ارشادی، مهندس امنیت شبکه کمپانی NEC، در مورد ویزای اسکیل ورکر استرالیا، کسب امتیازهای لازم و آزمون زبان PTE صحبت می‌کنه.
+
+YouTube: https://youtube.com/watch?v=q_dNcyReszY
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep05-australia-skilled-worker.mp3" length="72167469" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep05-australia-skilled-worker</guid>
+      <pubDate>Mon, 30 Nov 2020 12:00:00 GMT</pubDate>
+      <itunes:duration>1:15:10</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[وبینار تجربه مهاجرت به هلند از طریق ویزای استارتاپ | Europe Startup Visa]]></title>
+      <description><![CDATA[حسین گل‌حسینی، فاندر MeetStories، در مورد استاراتاپ ویزای هلند و قوانین این ویزا در کشورهای اروپایی مثل پرتغال، لیتوانی و استونی صحبت می‌کنه.
+
+YouTube: https://youtube.com/watch?v=_jPtVIbfnkc
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep06-netherlands-startup-visa.mp3" length="86468397" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep06-netherlands-startup-visa</guid>
+      <pubDate>Wed, 02 Dec 2020 12:00:00 GMT</pubDate>
+      <itunes:duration>1:30:04</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[تجربه مهاجرت به آلمان از طریق ویزای کاری | Immigration to Germany]]></title>
+      <description><![CDATA[سعید زبردست، فرانت‌اند دولوپر ارشد، بدون مدرک تحصیلی اقامت کاری آلمان گرفته. از تجربیات مهاجرت، گرفتن کار، ویزا و زندگی در آلمان صحبت می‌کنه.
+
+YouTube: https://youtube.com/watch?v=69BO9h6nlI8
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep07-germany-work-visa-saeed.mp3" length="73845933" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep07-germany-work-visa-saeed</guid>
+      <pubDate>Tue, 15 Dec 2020 12:00:00 GMT</pubDate>
+      <itunes:duration>1:16:55</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[وبینار تخصصی رزومه نویسی و مصاحبه - قسمت اول | How to write a great resume?]]></title>
+      <description><![CDATA[جیمی، جاوا دولوپر ارشد در هلند، تجربیات رزومه نوشتن و مصاحبه کردن رو به اشتراک میذاره و رزومه‌های شرکت‌کننده‌ها رو بررسی می‌کنه.
+
+YouTube: https://youtube.com/watch?v=Gt2AQG-u8xM
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep08-resume-writing-part1.mp3" length="55799469" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep08-resume-writing-part1</guid>
+      <pubDate>Mon, 28 Dec 2020 12:00:00 GMT</pubDate>
+      <itunes:duration>58:07</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[وبینار تخصصی رزومه نویسی و مصاحبه - قسمت دوم | How to write a great resume?]]></title>
+      <description><![CDATA[ادامه وبینار رزومه نویسی با جیمی. بررسی بیشتر رزومه‌ها و پیشنهادات برای بهبود.
+
+YouTube: https://youtube.com/watch?v=HfEvIuUvF2Q
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep09-resume-writing-part2.mp3" length="66015021" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep09-resume-writing-part2</guid>
+      <pubDate>Thu, 31 Dec 2020 12:00:00 GMT</pubDate>
+      <itunes:duration>1:08:46</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[وبینار تجربه مهاجرت به آلمان از طریق ویزای کاری | Immigration to Germany]]></title>
+      <description><![CDATA[آزاده، مهندس تست کیفیت نرم‌افزار در مونیخ، از استاراتاپی در مونیخ جاب آفر گرفت و در کمتر از سه ماه ویزاش اوکی شد.
+
+YouTube: https://youtube.com/watch?v=Cc7DUInm_Ns
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep10-germany-work-visa-azadeh.mp3" length="55584429" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep10-germany-work-visa-azadeh</guid>
+      <pubDate>Tue, 09 Feb 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>57:54</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[وبینار تجربه مهاجرت به آلمان از زبان مدیر ارشد محصول | How to immigrate to Germany as a PM?]]></title>
+      <description><![CDATA[غنچه طاووسی، مدیر ارشد محصول در برلین، بدون مدرک تحصیلی به آلمان مهاجرت کرده. تنها غیرآلمانی تیمش هست.
+
+YouTube: https://youtube.com/watch?v=-3Sm7Bgumfc
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep11-germany-pm.mp3" length="87946413" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep11-germany-pm</guid>
+      <pubDate>Sat, 27 Feb 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>1:31:37</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[تجربه مهاجرت به فرانسه از طریق استاراتاپ ویزا]]></title>
+      <description><![CDATA[بهار ثباتی، فاندر Meapic در پاریس، از طریق تلنت ویزای فرانسه به Station F رفته و تجربیاتش رو به اشتراک میذاره.
+
+YouTube: https://youtube.com/watch?v=FmomnqQxbdo
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep12-france-startup-visa.mp3" length="85614765" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep12-france-startup-visa</guid>
+      <pubDate>Sun, 18 Apr 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>1:29:11</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[تجربه مهاجرت به استونی از طریق استارات آپ ویزا | Estonia Startup Visa]]></title>
+      <description><![CDATA[پویا کندری، فرانت اند دولوپر، از طریق استارتاپ ویزا به استونی مهاجرت کرد و بعد از شکست بیزنس مسیرش رو به عنوان دولوپر ادامه داد.
+
+YouTube: https://youtube.com/watch?v=6crvKL3MtaU
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep13-estonia-startup-visa.mp3" length="76205229" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep13-estonia-startup-visa</guid>
+      <pubDate>Wed, 07 Jul 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>1:19:23</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[تجربه مهاجرت به استرالیا و هلند از طریق ویزای کار | آفر کاری فیس‌بوک]]></title>
+      <description><![CDATA[زهرا آقاجانی، موبایل دولوپر ارشد در هلند، از طریق ویزای کاری به استرالیا و بعد به هلند مهاجرت کرده.
+
+YouTube: https://youtube.com/watch?v=nSXZzTKNWhw
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep14-australia-netherlands-facebook.mp3" length="66938541" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep14-australia-netherlands-facebook</guid>
+      <pubDate>Thu, 05 Aug 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>1:09:44</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[مهاجرت کاری به ترکیه و سوئد | Immigration to Turkey & Sweden as a Frontend Developer]]></title>
+      <description><![CDATA[علیرضا توکل با تجربه کاری دو سال و رشته تحصیلی حقوق بعد از ۷۲۲ اپلای موفق شد که به سوئد مهاجرت کنه.
+
+YouTube: https://youtube.com/watch?v=7yGvIwLd9OQ
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep15-turkey-sweden-frontend.mp3" length="41444013" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep15-turkey-sweden-frontend</guid>
+      <pubDate>Tue, 10 Aug 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>43:10</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[چرا آفر شرکت آلمانی رو ریجکت کردم و رفتم سوئد؟]]></title>
+      <description><![CDATA[علیرضا در مورد تجربه مصاحبه‌اش با شرکت آلمانی و سوئدی صحبت می‌کنه و دلیل رد کردن آفر آلمانی.
+
+YouTube: https://youtube.com/watch?v=7MuzirDnal0
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep16-rejected-german-offer-sweden.mp3" length="4724781" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep16-rejected-german-offer-sweden</guid>
+      <pubDate>Sun, 15 Aug 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>4:55</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[فیدبک های مصاحبه آزمایشی Behavioural Questions]]></title>
+      <description><![CDATA[بعد از ماک اینترویو با یکی از مدیر محصول‌ها، زهرا نظراتش رو در مورد بهبود دادن پاسخ‌ها و نحوه برخورد در مصاحبه توضیح میده.
+
+YouTube: https://youtube.com/watch?v=HoK9oTWuNzE
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep17-behavioural-interview-feedback.mp3" length="8395437" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep17-behavioural-interview-feedback</guid>
+      <pubDate>Fri, 20 Aug 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>8:45</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[تجربه مهاجرت مجید اکتسابی، دیتا ساینتیست شرکت نوکیا | فنلاند]]></title>
+      <description><![CDATA[مجید حدود ۱۶ ساله که برای شرکت نوکیا در کشورهای مختلف کار کرده و الان ۹ ساله ساکن فنلاند هست.
+
+YouTube: https://youtube.com/watch?v=BIA9-53_NzU
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep18-nokia-data-scientist-finland.mp3" length="32143917" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep18-nokia-data-scientist-finland</guid>
+      <pubDate>Sun, 19 Sep 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>33:29</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[سیاوش احمدپور، مهندس نرم افزار | استکهلم، سوئد | بخش اول]]></title>
+      <description><![CDATA[سیاوش در ابتدا به ترکیه و پس از دو سال به سوئد مهاجرت کرده و در شرکت Klarna مشغول به کار هست.
+
+YouTube: https://youtube.com/watch?v=8XBaqOwLSmY
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep19-sweden-software-engineer-part1.mp3" length="33114285" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep19-sweden-software-engineer-part1</guid>
+      <pubDate>Sun, 26 Sep 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>34:30</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[سیاوش احمدپور، مهندس نرم افزار | استکهلم، سوئد | بخش دوم]]></title>
+      <description><![CDATA[ادامه گفت‌وگو با سیاوش احمدپور در مورد تجربه کار در Klarna و زندگی در استکهلم.
+
+YouTube: https://youtube.com/watch?v=9XRsjzr_bzY
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep20-sweden-software-engineer-part2.mp3" length="32984109" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep20-sweden-software-engineer-part2</guid>
+      <pubDate>Sun, 26 Sep 2021 12:00:00 GMT</pubDate>
+      <itunes:duration>34:22</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[Join Me Live: An Exclusive Invite from Alex to Explore the World of Design Career!]]></title>
+      <description><![CDATA[Alexander Pierce, Head of Design at Instruct in the Netherlands, shares insights on his design career journey.
+
+YouTube: https://youtube.com/watch?v=P3vbeFOGTSQ
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep21-design-career-alex.mp3" length="1133229" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep21-design-career-alex</guid>
+      <pubDate>Tue, 03 Oct 2023 12:00:00 GMT</pubDate>
+      <itunes:duration>1:11</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[اگه به ۲۰ سالگیت برگردی چه توصیه‌ای به خودت میکنی؟]]></title>
+      <description><![CDATA[کلیپ کوتاه از لایو — توصیه به خود ۲۰ ساله.
+
+YouTube: https://youtube.com/watch?v=s4wAox0QfqY
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep22-advice-to-20-year-old.mp3" length="862893" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep22-advice-to-20-year-old</guid>
+      <pubDate>Fri, 20 Oct 2023 12:00:00 GMT</pubDate>
+      <itunes:duration>0:54</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[How can you land a tech job in these tough time?]]></title>
+      <description><![CDATA[Short clip from a live session about landing tech jobs in challenging times.
+
+YouTube: https://youtube.com/watch?v=5cmo0jYewo4
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep23-land-tech-job.mp3" length="1773741" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep23-land-tech-job</guid>
+      <pubDate>Fri, 20 Oct 2023 12:00:00 GMT</pubDate>
+      <itunes:duration>1:51</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[شرکت‌ها پلی هستن برای رشد من]]></title>
+      <description><![CDATA[کلیپ کوتاه از لایو علیرضا غفاری، Senior Data Engineer در نوکیا فنلاند.
+
+YouTube: https://youtube.com/watch?v=XUegujWkTnI
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep24-companies-are-bridges.mp3" length="171693" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep24-companies-are-bridges</guid>
+      <pubDate>Mon, 20 Oct 2025 12:00:00 GMT</pubDate>
+      <itunes:duration>0:11</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+    <item>
+      <title><![CDATA[زندگی و کار در برلین به‌عنوان طراح محصول؛ تجربه‌های من از مهاجرت شغلی]]></title>
+      <description><![CDATA[بهمن بهروزی، طراح محصول ارشد در شرکت هلوفرش آلمان، از تجربه ۱۰ ساله کاری و مهاجرت به آلمان صحبت می‌کنه.
+
+YouTube: https://youtube.com/watch?v=1GCMxh8788A
+Telegram: https://t.me/TechImmigrants
+YouTube Channel: https://youtube.com/c/TechImmigrants]]></description>
+      <enclosure url="https://github.com/TechImmigrants/podcast/releases/download/episodes-v1/ep25-berlin-product-designer.mp3" length="44609325" type="audio/mpeg"/>
+      <guid isPermaLink="false">tech-immigrants-ep25-berlin-product-designer</guid>
+      <pubDate>Mon, 20 Oct 2025 12:00:00 GMT</pubDate>
+      <itunes:duration>46:28</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:image href="https://raw.githubusercontent.com/TechImmigrants/podcast/main/cover.png"/>
+    </item>
+  </channel>
+</rss>
